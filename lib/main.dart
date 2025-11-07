@@ -2807,7 +2807,7 @@ class MqttAppHomeState extends State<MqttAppHome> {
                         Expanded(
                           child: Text(
                             AppLocalizations.of(context)?.filterOptions ?? 'Filter Options',
-                            style: TextStyle(
+                            style: const TextStyle(
                               fontSize: 14,
                               fontWeight: FontWeight.w600,
                               color: Colors.white,
