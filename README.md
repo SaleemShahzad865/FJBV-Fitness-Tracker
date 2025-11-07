@@ -1,4 +1,4 @@
-# my_app
+# FJBV Fitness Tracker
 
 A new Flutter project.
 
